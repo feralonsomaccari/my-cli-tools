@@ -16,11 +16,13 @@ func main() {
 
 	switch arguments[1] {
 	case "openrep":
-		fmt.Println("OPEJN THE REP")
 		commands.OpenRepository()
 	case "openpr":
-		fmt.Println("OPEN THE PR!!")
 		commands.OpenPR()
+	case "openjira":
+		commands.OpenJira()
+	case "openpaas":
+		commands.OpenPAAS()
 	default:
 		fmt.Println("Uknown command:", arguments[1])
 	}
